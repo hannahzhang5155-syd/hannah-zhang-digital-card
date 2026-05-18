@@ -1,0 +1,7 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#E8E6E3"/>
+  <rect x="70" y="60" width="1060" height="555" fill="#FAF8F5" stroke="#C9A962" stroke-opacity=".45"/>
+  <circle cx="600" cy="338" r="70" fill="#1A1A1A"/>
+  <path d="M580 302L648 338L580 374V302Z" fill="#C9A962"/>
+  <text x="600" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#1A1A1A">Media Cover</text>
+</svg>

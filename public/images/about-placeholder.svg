@@ -1,0 +1,15 @@
+<svg width="900" height="1200" viewBox="0 0 900 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1200" fill="#FAF8F5"/>
+  <rect x="70" y="70" width="760" height="1060" fill="url(#g)" stroke="#C9A962" stroke-opacity=".35"/>
+  <circle cx="450" cy="430" r="170" fill="#E8D5A8" fill-opacity=".55"/>
+  <path d="M245 900C300 730 395 650 450 650C505 650 600 730 655 900" fill="#1A1A1A" fill-opacity=".08"/>
+  <text x="450" y="980" text-anchor="middle" font-family="Georgia, serif" font-size="70" fill="#1A1A1A">HZ</text>
+  <text x="450" y="1040" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="7" fill="#C9A962">PORTRAIT PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="g" x1="70" y1="70" x2="830" y2="1130" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#F0EAE2"/>
+      <stop offset="1" stop-color="#E8E6E3"/>
+    </linearGradient>
+  </defs>
+</svg>

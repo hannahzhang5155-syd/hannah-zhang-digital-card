@@ -1,0 +1,15 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#FAF8F5"/>
+  <rect x="64" y="56" width="1072" height="563" fill="url(#g)" stroke="#C9A962" stroke-opacity=".32"/>
+  <rect x="250" y="220" width="700" height="235" fill="#FFFFFF" fill-opacity=".55" stroke="#C9A962" stroke-opacity=".25"/>
+  <text x="600" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="58" fill="#1A1A1A">Beauty Master</text>
+  <text x="600" y="378" text-anchor="middle" font-family="Georgia, serif" font-size="46" fill="#1A1A1A">Institute</text>
+  <text x="600" y="430" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="6" fill="#C9A962">EDUCATION PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="g" x1="64" y1="56" x2="1136" y2="619" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".55" stop-color="#F2ECE2"/>
+      <stop offset="1" stop-color="#E8E6E3"/>
+    </linearGradient>
+  </defs>
+</svg>

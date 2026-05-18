@@ -1,0 +1,15 @@
+<svg width="1200" height="675" viewBox="0 0 1200 675" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="675" fill="#1A1A1A"/>
+  <rect x="64" y="56" width="1072" height="563" fill="url(#g)" stroke="#C9A962" stroke-opacity=".55"/>
+  <circle cx="600" cy="338" r="76" fill="#FAF8F5" fill-opacity=".92"/>
+  <path d="M578 300L650 338L578 376V300Z" fill="#C9A962"/>
+  <text x="600" y="505" text-anchor="middle" font-family="Georgia, serif" font-size="58" fill="#FAF8F5">ACB News Interviews</text>
+  <text x="600" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" letter-spacing="6" fill="#E8D5A8">VIDEO COVER PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="g" x1="64" y1="56" x2="1136" y2="619" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2A2927"/>
+      <stop offset=".7" stop-color="#111111"/>
+      <stop offset="1" stop-color="#C9A962" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+</svg>

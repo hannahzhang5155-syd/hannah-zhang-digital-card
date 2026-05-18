@@ -1,0 +1,16 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#FAF8F5"/>
+  <rect x="120" y="100" width="1360" height="800" fill="url(#g)" stroke="#C9A962" stroke-opacity=".35"/>
+  <circle cx="1220" cy="260" r="210" fill="#E8D5A8" fill-opacity=".45"/>
+  <circle cx="430" cy="720" r="260" fill="#E8E6E3" fill-opacity=".85"/>
+  <path d="M340 680C470 495 636 406 838 412C1010 417 1156 492 1280 636" stroke="#1A1A1A" stroke-opacity=".16" stroke-width="2"/>
+  <text x="800" y="500" text-anchor="middle" font-family="Georgia, serif" font-size="92" fill="#1A1A1A">Hannah Zhang</text>
+  <text x="800" y="570" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" letter-spacing="8" fill="#C9A962">IMAGE PLACEHOLDER</text>
+  <defs>
+    <linearGradient id="g" x1="120" y1="100" x2="1480" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF9"/>
+      <stop offset=".52" stop-color="#F2ECE2"/>
+      <stop offset="1" stop-color="#D7C39A"/>
+    </linearGradient>
+  </defs>
+</svg>

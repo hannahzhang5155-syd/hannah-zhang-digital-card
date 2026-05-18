@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-cream font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-champagne/20 text-ink;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply px-6 py-20 md:px-12 md:py-28 lg:px-20 lg:py-32;
+  }
+
+  .section-label {
+    @apply text-xs font-medium uppercase tracking-widest text-champagne;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-sm border border-champagne bg-champagne px-8 py-3.5 text-sm font-medium uppercase tracking-wider text-cream transition-all duration-300 hover:bg-ink hover:border-ink hover:shadow-soft;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center rounded-sm border border-ink/20 bg-transparent px-8 py-3.5 text-sm font-medium uppercase tracking-wider text-ink transition-all duration-300 hover:border-champagne hover:text-champagne;
+  }
+}
+
+@layer utilities {
+  .animate-fade-up {
+    animation: fade-up 700ms ease both;
+  }
+
+  .animate-fade-up-delay {
+    animation: fade-up 800ms ease 160ms both;
+  }
+
+  .animate-soft-bounce {
+    animation: soft-bounce 1.8s ease-in-out infinite;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes soft-bounce {
+  0%,
+  100% {
+    transform: translate(-50%, 0);
+  }
+
+  50% {
+    transform: translate(-50%, 8px);
+  }
+}
